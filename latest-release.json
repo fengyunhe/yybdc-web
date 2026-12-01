@@ -1,8 +1,8 @@
 {
-  "version": "1.0.186",
-  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/VocabFloat-macOS.dmg",
-  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/VocabFloat.exe",
-  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/vocab-float_amd64.deb",
-  "release_notes": "### 🚀 新增字幕模式\n- 无边框透明单词条：单行/多行排版、左右对齐、彩虹流动边框可开关、悬停工具条（跳过/撤销/发音/暂停）\n- 跨屏幕拖拽不弹回、滚轮字号 0.5×–3.0×、双击复位、Ctrl+Alt+L 锁定穿透\n- 休眠与锁屏唤醒后自动重建窗口，字幕不再消失\n### 🧠 记忆与练习\n- FSRS 记忆调度取代旧间隔算法（旧数据平滑迁移），到期词优先复习\n- 回忆模式：藏释义/例句、例句挖空、薄弱词拼写自测\n### 🔊 发音\n- 系统 TTS 与真人音源可排优先级，翻页预取下一词，缓存可清理\n### 📚 词本与数据\n- 批量跳过/撤销跳过、已掌握聚合词本与掌握率、剪贴板划词导入、JSON 导入导出\n### 🛠 体验\n- 免打扰时段、学习看板（日历热力图 + 每日趋势）、检查更新入口、邀请得积分",
-  "updated_at": "2026-12-01T13:00:00Z"
+  "version": "v1.0.187",
+  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.187/VocabFloat-macOS.dmg",
+  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.187/VocabFloat.exe",
+  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.187/vocab-float_amd64.deb",
+  "release_notes": "\n### 🐛 Bug Fixes\n- fix(subtitle): 双屏拖拽不再被夹持弹回原屏\n### 🔧 Chores\n- chore(web): 同步官网子模块（字幕模式专题与新功能补齐）",
+  "updated_at": "2026-12-01T05:47:48Z"
 }
