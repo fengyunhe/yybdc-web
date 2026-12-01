@@ -79,15 +79,17 @@ async function loadReleaseInfo() {
         if (!res.ok) return;
 
         const data = await res.json();
+        // 版本号可能带 "v" 前缀（CI 写入的是 tag 名），统一去掉后再拼展示文案
+        const version = String(data.version || "").replace(/^v/i, "");
 
         const versionDisplay = document.getElementById("version-display");
         if (versionDisplay) {
-            versionDisplay.textContent = `最新版本: v${data.version}`;
+            versionDisplay.textContent = `最新版本: v${version}`;
         }
 
         const footerVersion = document.getElementById("footer-version");
         if (footerVersion) {
-            footerVersion.textContent = `VocabFloat v${data.version}`;
+            footerVersion.textContent = `VocabFloat v${version}`;
         }
 
         const macosLink = document.getElementById("macos-link");

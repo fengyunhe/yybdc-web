@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VocabFloat - 置顶悬浮，背词更轻松</title>
-    <meta name="description" content="macOS 桌面悬浮单词学习工具，置顶显示单词卡片，帮助高效记忆英语词汇">
+    <title>VocabFloat - 置顶悬浮 / 字幕模式，背词更轻松</title>
+    <meta name="description" content="跨平台桌面悬浮单词学习工具：置顶单词卡片、无边框字幕模式、回忆模式、FSRS 记忆调度与真人发音，利用碎片时间背单词">
+    <meta name="keywords" content="背单词,单词卡片,字幕模式,悬浮单词,FSRS,间隔重复,macOS 背单词,桌面单词">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +25,7 @@
                 Vocab<span>Float</span>
             </a>
             <ul class="navbar-links">
+                <li><a href="#subtitle">字幕模式</a></li>
                 <li><a href="#features">功能</a></li>
                 <li><a href="#screenshots">界面</a></li>
                 <li><a href="#pricing">价格</a></li>
@@ -53,8 +55,11 @@
             <p class="hero-tagline animate-reveal-delay">
                 置顶悬浮，背词更轻松
             </p>
+            <p class="hero-badge animate-reveal-delay">
+                <span class="hero-badge-dot"></span> 新增字幕模式：无边框透明单词条，压在任何窗口上都能背
+            </p>
             <p class="hero-description animate-reveal-delay">
-                跨平台桌面悬浮单词学习工具，置顶显示单词卡片，帮助高效记忆英语词汇
+                跨平台桌面单词工具：卡片置顶、字幕穿透、FSRS 智能调度
             </p>
             <p class="hero-platforms animate-reveal-delay">
                 <i class="fa-solid fa-check-circle"></i> macOS 12+（含老系统）
@@ -100,47 +105,206 @@
                         <i class="fa-solid fa-thumb-tack feature-icon"></i>
                     </div>
                     <h3 class="feature-title">悬浮单词卡片</h3>
-                    <p class="feature-description">macOS 置顶窗口，不干扰日常操作</p>
+                    <p class="feature-description">置顶窗口，不干扰日常操作；音标、释义、例句与例句翻译一屏看全</p>
                 </div>
                 <!-- Feature 2 -->
-                <div class="feature-card scroll-animate">
+                <div class="feature-card feature-highlight scroll-animate">
+                    <span class="feature-badge">NEW</span>
                     <div class="feature-icon-wrap">
-                        <i class="fa-solid fa-sync-alt feature-icon"></i>
+                        <i class="fa-solid fa-closed-captioning feature-icon"></i>
                     </div>
-                    <h3 class="feature-title">自动轮播</h3>
-                    <p class="feature-description">可配置间隔时间，循环随机展示单词</p>
+                    <h3 class="feature-title">字幕模式</h3>
+                    <p class="feature-description">无边框透明单词条，压在全屏游戏、视频、IDE 上也能背；彩虹边框可开关</p>
                 </div>
                 <!-- Feature 3 -->
-                <div class="feature-card scroll-animate">
-                    <div class="feature-icon-wrap">
-                        <i class="fa-solid fa-palette feature-icon"></i>
-                    </div>
-                    <h3 class="feature-title">主题管理</h3>
-                    <p class="feature-description">内置多套主题，支持自定义颜色与背景图片</p>
-                </div>
-                <!-- Feature 4 -->
-                <div class="feature-card scroll-animate">
-                    <div class="feature-icon-wrap">
-                        <i class="fa-solid fa-volume-up feature-icon"></i>
-                    </div>
-                    <h3 class="feature-title">语音朗读</h3>
-                    <p class="feature-description">macOS TTS 发音，支持连续点击排队播放</p>
-                </div>
-                <!-- Feature 5 -->
-                <div class="feature-card scroll-animate">
-                    <div class="feature-icon-wrap">
-                        <i class="fa-solid fa-book feature-icon"></i>
-                    </div>
-                    <h3 class="feature-title">生词本管理</h3>
-                    <p class="feature-description">添加/删除单词，输入自动补全翻译、音标、例句</p>
-                </div>
-                <!-- Feature 6 -->
                 <div class="feature-card scroll-animate">
                     <div class="feature-icon-wrap">
                         <i class="fa-solid fa-compress-alt feature-icon"></i>
                     </div>
                     <h3 class="feature-title">迷你模式</h3>
-                    <p class="feature-description">紧凑的单词展示，最小化占用屏幕空间</p>
+                    <p class="feature-description">紧凑的单词展示，宽高随内容自动收缩，最大化省屏幕</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-sync-alt feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">自动轮播</h3>
+                    <p class="feature-description">3–30 秒可调间隔循环展示，到期该复习的词优先出现</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-eye-slash feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">回忆模式</h3>
+                    <p class="feature-description">先藏释义和例句，强制主动回忆；支持例句挖空与薄弱词拼写自测</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="feature-card feature-highlight scroll-animate">
+                    <span class="feature-badge">NEW</span>
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-brain feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">FSRS 记忆调度</h3>
+                    <p class="feature-description">按遗忘曲线算每个词的最佳复习时间，认识的词少打扰、生词多复习</p>
+                </div>
+                <!-- Feature 7 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-volume-up feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">真人发音</h3>
+                    <p class="feature-description">系统 TTS 与真人音源可排优先级，翻页即预取下一词，发音不卡顿</p>
+                </div>
+                <!-- Feature 8 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-palette feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">主题管理</h3>
+                    <p class="feature-description">内置多套主题，主题编辑器可自定义颜色、背景图与透明度</p>
+                </div>
+                <!-- Feature 9 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-book feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">词本管理</h3>
+                    <p class="feature-description">内置行业词本，批量跳过/取消跳过、已掌握词本与掌握率、JSON 导入导出</p>
+                </div>
+                <!-- Feature 10 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-chart-line feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">学习看板</h3>
+                    <p class="feature-description">日历热力图 + 每日趋势，连续学习天数与每日目标一目了然</p>
+                </div>
+                <!-- Feature 11 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-moon feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">免打扰时段</h3>
+                    <p class="feature-description">指定时段自动隐身，不用在开会、专注时手动关；时区按实际生效</p>
+                </div>
+                <!-- Feature 12 -->
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon-wrap">
+                        <i class="fa-solid fa-keyboard feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">全局快捷键</h3>
+                    <p class="feature-description">系统级热键，前台、后台、游戏里都能翻词，也可整体关闭</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subtitle Mode Section -->
+    <section id="subtitle" class="section subtitle-section">
+        <div class="container">
+            <h2 class="section-title scroll-animate">
+                <i class="fa-solid fa-closed-captioning title-accent"></i> 字幕模式
+                <span class="section-badge">NEW</span>
+            </h2>
+            <p class="section-subtitle scroll-animate">
+                没有卡片、没有边框，只有一行词趴在窗口上，像看电影字幕一样背
+            </p>
+
+            <div class="subtitle-showcase">
+                <!-- Mock preview -->
+                <div class="subtitle-visual scroll-animate">
+                    <div class="mock-screen">
+                        <div class="mock-screen-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mock-app-lines">
+                            <div class="mock-line" style="width: 62%"></div>
+                            <div class="mock-line" style="width: 84%"></div>
+                            <div class="mock-line" style="width: 47%"></div>
+                            <div class="mock-line" style="width: 73%"></div>
+                            <div class="mock-line" style="width: 38%"></div>
+                            <div class="mock-line" style="width: 66%"></div>
+                        </div>
+                        <div class="subtitle-mock">
+                            <span class="subtitle-mock-word">profession</span>
+                            <span class="subtitle-mock-phon">/prəˈfɛʃən/</span>
+                            <span class="subtitle-mock-def">n. 职业</span>
+                        </div>
+                        <div class="subtitle-mock-toolbar">
+                            <span><i class="fa-solid fa-xmark"></i></span>
+                            <span><i class="fa-solid fa-arrow-rotate-left"></i></span>
+                            <span><i class="fa-solid fa-volume-high"></i></span>
+                            <span><i class="fa-solid fa-pause"></i></span>
+                        </div>
+                    </div>
+                    <p class="subtitle-caption">
+                        鼠标移过去才会浮出小工具条：跳过 / 撤销跳过 / 朗读 / 暂停，平时完全隐去
+                    </p>
+                </div>
+
+                <!-- Points -->
+                <div class="subtitle-points scroll-animate">
+                    <div class="subtitle-point">
+                        <i class="fa-solid fa-bolt"></i>
+                        <div>
+                            <h4>全屏、游戏、IDE 上都看得见</h4>
+                            <p>无边框透明条，压在别的窗口上也不挡内容；全屏应用照样显示。</p>
+                        </div>
+                    </div>
+                    <div class="subtitle-point">
+                        <i class="fa-solid fa-text-width"></i>
+                        <div>
+                            <h4>单行 / 多行自动切换</h4>
+                            <p>短词单行居中，长例句自动换多行，支持左对齐与右对齐。</p>
+                        </div>
+                    </div>
+                    <div class="subtitle-point">
+                        <i class="fa-solid fa-rainbow"></i>
+                        <div>
+                            <h4>彩虹流动边框，可一键关掉</h4>
+                            <p>一条会呼吸的渐变描边；嫌花就关掉，只剩纯文字。</p>
+                        </div>
+                    </div>
+                    <div class="subtitle-point">
+                        <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        <div>
+                            <h4>拖到哪都行，包括副屏</h4>
+                            <p>跨屏幕拖拽不会被弹回；滚轮实时缩放字号 0.5×–3.0×，双击复位 1.0×。</p>
+                        </div>
+                    </div>
+                    <div class="subtitle-point">
+                        <i class="fa-solid fa-lock"></i>
+                        <div>
+                            <h4>锁定穿透，点它等于点桌面</h4>
+                            <p>锁定后鼠标点击直接落到下面的应用，不误触；<span class="kbd">Ctrl+Alt+L</span> 解锁。</p>
+                        </div>
+                    </div>
+                    <div class="subtitle-point">
+                        <i class="fa-solid fa-moon"></i>
+                        <div>
+                            <h4>休眠、锁屏、免打扰都不丢</h4>
+                            <p>唤醒后自动重建窗口，字幕不会莫名消失；免打扰时段自动隐身。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotkeys -->
+            <div class="hotkey-panel scroll-animate">
+                <h3 class="hotkey-title"><i class="fa-solid fa-keyboard"></i> 字幕模式快捷键</h3>
+                <div class="hotkey-list">
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Ctrl</span><span class="kbd">[</span></span><span>上一个单词</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Ctrl</span><span class="kbd">]</span></span><span>下一个单词</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Ctrl</span><span class="kbd">Alt</span><span class="kbd">Space</span></span><span>朗读发音</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Ctrl</span><span class="kbd">Alt</span><span class="kbd">K</span></span><span>跳过（以后不再出现）</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Ctrl</span><span class="kbd">Alt</span><span class="kbd">Shift</span><span class="kbd">K</span></span><span>撤销跳过</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Alt</span><span class="kbd">↑</span></span><span>认识，延长复习间隔</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Alt</span><span class="kbd">↓</span></span><span>不认识，尽快再出现</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Ctrl</span><span class="kbd">Cmd</span><span class="kbd">D</span></span><span>划词查词弹窗</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">Ctrl</span><span class="kbd">Alt</span><span class="kbd">L</span></span><span>锁定 / 解锁（鼠标穿透）</span></div>
+                    <div class="hotkey-row"><span class="kbd-group"><span class="kbd">滚轮</span></span><span>字幕字号 0.5×–3.0×，双击复位</span></div>
                 </div>
             </div>
         </div>
@@ -290,7 +454,7 @@
                     </div>
                     <h3 class="download-title">macOS</h3>
                     <p class="download-info">支持 macOS 12+<br>Apple Silicon / Intel</p>
-                    <a id="macos-link" href="https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.134/VocabFloat-macOS.dmg" class="btn-download">下载 DMG</a>
+                    <a id="macos-link" href="https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/VocabFloat-macOS.dmg" class="btn-download">下载 DMG</a>
                 </div>
                 <div class="download-card scroll-animate">
                     <div class="download-platform">
@@ -298,7 +462,7 @@
                     </div>
                     <h3 class="download-title">Windows</h3>
                     <p class="download-info">支持 Windows 10+</p>
-                    <a id="windows-link" href="https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.134/VocabFloat.exe" class="btn-download">下载 EXE</a>
+                    <a id="windows-link" href="https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/VocabFloat.exe" class="btn-download">下载 EXE</a>
                 </div>
                 <div class="download-card scroll-animate">
                     <div class="download-platform">
@@ -306,7 +470,7 @@
                     </div>
                     <h3 class="download-title">Linux</h3>
                     <p class="download-info">支持 Ubuntu / Debian</p>
-                    <a id="linux-link" href="https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.134/vocab-float_amd64.deb" class="btn-download">下载 DEB</a>
+                    <a id="linux-link" href="https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/vocab-float_amd64.deb" class="btn-download">下载 DEB</a>
                 </div>
             </div>
         </div>
