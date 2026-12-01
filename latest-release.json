@@ -1,8 +1,8 @@
 {
-  "version": "v1.0.185",
-  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.185/VocabFloat-macOS.dmg",
-  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.185/VocabFloat.exe",
-  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.185/vocab-float_amd64.deb",
-  "release_notes": "\n### 🐛 Bug Fixes\n- fix(subtitle): 休眠/锁屏唤醒后强制重建窗口，修复字幕消失",
-  "updated_at": "2026-11-29T03:24:12Z"
+  "version": "v1.0.186",
+  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/VocabFloat-macOS.dmg",
+  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/VocabFloat.exe",
+  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.186/vocab-float_amd64.deb",
+  "release_notes": "\n### 🐛 Bug Fixes\n- fix(subtitle): 修复单行字幕窗口宽度无限膨胀导致字幕消失",
+  "updated_at": "2026-12-01T05:07:39Z"
 }
