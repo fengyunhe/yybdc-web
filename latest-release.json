@@ -1,8 +1,8 @@
 {
-  "version": "v1.0.187",
-  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.187/VocabFloat-macOS.dmg",
-  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.187/VocabFloat.exe",
-  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.187/vocab-float_amd64.deb",
-  "release_notes": "\n### 🐛 Bug Fixes\n- fix(subtitle): 双屏拖拽不再被夹持弹回原屏\n### 🔧 Chores\n- chore(web): 同步官网子模块（字幕模式专题与新功能补齐）",
-  "updated_at": "2026-12-01T05:47:48Z"
+  "version": "v1.0.188",
+  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.188/VocabFloat-macOS.dmg",
+  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.188/VocabFloat.exe",
+  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.188/vocab-float_amd64.deb",
+  "release_notes": "\n### 🐛 Bug Fixes\n- fix(card): 右键菜单开关项点击无效（PySide6 不向 functools.partial 槽传信号参数）\n### 🔧 Chores\n- chore(web): 同步官网子模块（下载兜底链接 v1.0.187）",
+  "updated_at": "2026-12-02T09:51:25Z"
 }
