@@ -1,8 +1,8 @@
 {
-  "version": "v1.0.188",
-  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.188/VocabFloat-macOS.dmg",
-  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.188/VocabFloat.exe",
-  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.188/vocab-float_amd64.deb",
-  "release_notes": "\n### 🐛 Bug Fixes\n- fix(card): 右键菜单开关项点击无效（PySide6 不向 functools.partial 槽传信号参数）\n### 🔧 Chores\n- chore(web): 同步官网子模块（下载兜底链接 v1.0.187）",
-  "updated_at": "2026-12-02T09:51:25Z"
+  "version": "v1.0.189",
+  "macos_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.189/VocabFloat-macOS.dmg",
+  "windows_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.189/VocabFloat.exe",
+  "linux_url": "https://github.com/fengyunhe/yybdc-web/releases/download/v1.0.189/vocab-float_amd64.deb",
+  "release_notes": "\n### 🚀 Features\n- feat(scheduler): 答错词在当前会话间隔 2 张卡后优先复现，短期错题不再等到下次长期复习\n- feat(card): 卡片展示词源、常见搭配、近义词和反义词等扩展记忆线索；无数据时自动隐藏\n- feat(card): 状态栏补充当前单词的 FSRS 下次复习日期提示\n- feat(stats): 统计面板新增「今日到期」和「薄弱词」入口\n- feat(recall): 新增听音选词回忆方向，自动播放发音并从英文单词选项中选择\n- feat(stats): 统计面板提供薄弱词拼写自测入口，无薄弱词时禁用\n- feat(recall): 统计面板新增错题本回忆入口，复用已有错题范围做主动回忆复习\n\n### 🎨 UI\n- fix(lookup): 划词查词浮窗跟随当前主题背景、文字、边框和按钮配色，避免深色主题下出现白底浅字\n- fix(spelling): 拼写自测对话框统一输入框、主次按钮和对错反馈配色\n- fix(stats): 统计面板统一卡片、标签页、按钮和图表辅助线的主题配色\n- fix(registration): 注册/试用对话框补齐主题背景、输入框和按钮样式\n\n### ✅ Tests\n- test(scheduler): 覆盖错题会话内重练、掌握后退出重练、词表切换后清理过期记录\n- test(api): 覆盖近反义词、搭配和词源的稳健解析\n- test(card): 覆盖扩展线索文案、到期日期提示和听音选词自动发音\n- test(recall): 覆盖听音选词选项生成（选项为英文单词，不含释义）\n- test(stats): 覆盖薄弱词练习入口的启用状态与打开自测\n- test(recall): 覆盖错题本回忆范围参数传递与统计面板错题入口启用条件",
+  "updated_at": "2026-12-14T05:34:57Z"
 }
